@@ -1,6 +1,6 @@
 # Postory
 
-Postory transforme les mails rattachés à un projet en tableau de bord partageable. On y transfère les mails d'un dossier, un achat immobilier par exemple, et l'application en tire une chronologie, une bibliothèque de pièces versionnées et un annuaire des interlocuteurs. Un agent IA lit chaque nouveau mail et propose les mises à jour, que l'utilisateur accepte, modifie ou refuse.
+Postory transforme les mails rattachés à un projet en tableau de bord partageable. L'utilisateur relie sa boîte Gmail et associe à chaque projet un ou plusieurs libellés ; Postory importe les mails qui les portent, ceux d'un achat immobilier par exemple, et en tire une chronologie, une bibliothèque de pièces versionnées et un annuaire des interlocuteurs. Un agent IA lit chaque nouveau mail et propose les mises à jour, que l'utilisateur accepte, modifie ou refuse.
 
 C'est le projet final du bootcamp Web Development du Wagon.
 
