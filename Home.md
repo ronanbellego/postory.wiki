@@ -4,7 +4,7 @@ Postory transforme les mails rattachés à un projet en tableau de bord partagea
 
 C'est le projet final du bootcamp Web Development du Wagon.
 
-Ce wiki fait foi pour la documentation fonctionnelle du projet. L'installation et l'organisation du travail sont décrites dans le [README](https://github.com/ronanbellego/postory#readme).
+Ce wiki est la version publiée de la documentation du dossier [`docs/`](https://github.com/ronanbellego/postory/tree/master/docs), versionnée avec le code : c'est elle qui fait foi, et le wiki est mis à jour après chaque fusion qui la modifie. L'installation et l'organisation du travail sont décrites dans le [README](https://github.com/ronanbellego/postory#readme).
 
 ## Pages
 
@@ -14,4 +14,4 @@ Ce wiki fait foi pour la documentation fonctionnelle du projet. L'installation e
 | [[Priorisation]] | Découpage en V1, V2 et V3, avec les échéances |
 | [[Parcours utilisateurs|Parcours-utilisateurs]] | Les quatorze parcours, ligne par ligne (une issue par ligne, étiquettes `P1` à `P14`) |
 | [[Maquette écran par écran|Maquette-ecran-par-ecran]] | Chaque écran de la maquette V4, toutes versions confondues |
-| [[Schéma de base de données|Schema-base-de-donnees]] | Les neuf tables de la V1, les choix de conception, les ajouts prévus en V2 et V3, le code DBML |
+| [[Schéma de base de données|Schema-base-de-donnees]] | Les onze tables de la V1, les choix de conception, les ajouts prévus en V2 et V3, le code DBML |
